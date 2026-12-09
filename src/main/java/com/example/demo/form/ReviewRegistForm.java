@@ -13,4 +13,5 @@ public class ReviewRegistForm {
   private Date visiDate;
   private Integer rating;
   private String comment;
+  // Integer（ラッパークラス）nullを扱える
 }
